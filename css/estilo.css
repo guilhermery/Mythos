@@ -287,6 +287,19 @@ tbody tr:hover {
     border-radius: 5px;
 }
 
+#sugestoes input:focus, #sugestoes select:focus, #sugestoes textarea:focus {
+    outline: 2px solid var(--cor-secundaria);
+    border-color: var(--cor-primaria);
+}
+
+#sugestoes input:hover, #sugestoes select:hover, #sugestoes textarea:hover {
+    border-color: var(--cor-secundaria);
+}
+
+#sugestoes button {
+    margin-top: 10px;
+}
+
 @media (max-width: 768px) {
     header {
         flex-direction: column;
