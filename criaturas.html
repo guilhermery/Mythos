@@ -185,20 +185,17 @@
                     <legend>Sobre você</legend>
                     <div>
                         <label for="nome">Seu nome:</label>
-                        <input type="text" id="nome" name="nome"
-                            placeholder="Digite seu nome"
-                            minlength="3" maxlength="50" required>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" minlength="3" maxlength="50" required>
+                        <small class="erro" id="erro-nome"></small>
                     </div>
                     <div>
                         <label for="email">E-mail:</label>
-                        <input type="email" id="email" name="email"
-                            placeholder="exemplo@email.com">
+                        <input type="email" id="email" name="email" placeholder="exemplo@email.com">
+                        <small class="erro" id="erro-email"></small>
                     </div>
                     <div>
                         <label for="telefone">Telefone:</label>
-                        <input type="tel" id="telefone" name="telefone"
-                            placeholder="(00) 00000-0000"
-                            pattern="[0-9() -]{10,15}">
+                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" pattern="[0-9() -]{10,15}">
                     </div>
                 </fieldset>
                 <fieldset>
@@ -215,24 +212,19 @@
                     </div>
                     <div>
                         <label for="descricao">Informação ou história:</label>
-                        <textarea id="descricao" name="descricao"
-                            placeholder="Conte sua sugestão..."
-                            minlength="10" maxlength="500" required></textarea>
+                        <textarea id="descricao" name="descricao" placeholder="Conte sua sugestão" minlength="10" maxlength="500" required></textarea>
+                        <small class="erro" id="erro-descricao"></small>
                     </div>
                     <div>
                         <p>Você gostaria de ver essa sugestão no site?</p>
-                        <label>
-                            <input type="radio" name="publicacao" value="sim" required>
-                            Sim
-                        </label>
-                        <label>
-                            <input type="radio" name="publicacao" value="nao">
-                            Não
-                        </label>
+                        <label> <input type="radio" name="publicacao" value="sim" required>Sim</label>
+                        <label> <input type="radio" name="publicacao" value="nao">Não</label>
+                        <small class="erro" id="erro-publicacao"></small>
                     </div>
                 </fieldset>
                 <button type="submit" class="botao">Enviar sugestão</button>
                 <button type="reset" class="botao">Limpar formulário</button>
+                <p id="mensagem-sucesso" aria-live="polite"></p>
             </form>
         </section>
     </main>

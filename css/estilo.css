@@ -300,6 +300,37 @@ tbody tr:hover {
     margin-top: 10px;
 }
 
+.card.animar {
+    animation: destaque 0.4s ease;
+}
+
+@keyframes destaque {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.erro {
+    color: #c0392b;
+    font-size: 14px;
+}
+
+.campo-invalido {
+    border: 2px solid #c0392b !important;
+}
+
+#mensagem-sucesso {
+    color: var(--cor-primaria);
+    font-weight: bold;
+    margin-top: 10px;
+}
+
 @media (max-width: 768px) {
     header {
         flex-direction: column;
