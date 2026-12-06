@@ -51,6 +51,8 @@ header p {
 }
 
 footer {
+    display: flex;
+    justify-content: space-between;
     background-color: var(--cor-primaria);
     color: var(--cor-fundo);
     margin-top: 15px;
@@ -102,6 +104,7 @@ footer a {
     font-weight: bold;
     padding: 5px;
     width: 160px;
+    cursor: pointer;
     border-radius: 10px;
     border: 1px solid var(--cor-primaria);
     
@@ -298,4 +301,32 @@ tbody tr:hover {
 
 .historia.visivel {
     display: block;
+}
+
+#sugestoes form {
+    max-width: 600px;
+}
+
+#sugestoes fieldset {
+    padding: 15px;
+    border: 1px solid var(--cor-fundo-secundaria);
+    border-radius: 10px;
+}
+
+#sugestoes legend {
+    color: var(--cor-primaria);
+    font-weight: bold;
+}
+
+#sugestoes fieldset div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 10px 0;
+}
+
+#sugestoes input, #sugestoes select, #sugestoes textarea {
+    padding: 8px;
+    border: 1px solid var(--cor-fundo-secundaria);
+    border-radius: 5px;
 }

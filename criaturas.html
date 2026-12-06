@@ -45,7 +45,7 @@
                 grega, nórdica e egípcia.
             </p>
             <div id="cards">
-                <div class="card criatura">
+                <div class="card">
                     <h3>Cérbero</h3>
                     <p class="descricao">Mitologia Grega</p>
                     <img src="img/Cerberus.jpg" alt="Representação de Cérbero">
@@ -59,7 +59,7 @@
                         </p>
                     </div>
                 </div>
-                <div class="card criatura">
+                <div class="card">
                     <h3>Medusa</h3>
                     <p class="descricao">Mitologia Grega</p>
                     <img src="img/Medusa.jpg" alt="Representação de Medusa">
@@ -74,7 +74,7 @@
                         </p>
                     </div>
                 </div>
-                <div class="card criatura">
+                <div class="card">
                     <h3>Minotauro</h3>
                     <p class="descricao">Mitologia Grega</p>
                     <img src="img/Minotauro.jpg" alt="Representação do Minotauro">
@@ -89,7 +89,7 @@
                         </p>
                     </div>
                 </div>
-                <div class="card criatura">
+                <div class="card">
                     <h3>Fenrir</h3>
                     <p class="descricao">Mitologia Nórdica</p>
                     <img src="img/Fenrir.jpg" alt="Representação do lobo Fenrir">
@@ -104,7 +104,7 @@
                         </p>
                     </div>
                 </div>
-                <div class="card criatura">
+                <div class="card">
                     <h3>Jormungandr</h3>
                     <p class="descricao">Mitologia Nórdica</p>
                     <img src="img/Jormungandr.jpg" alt="Representação da serpente Jörmungandr">
@@ -119,7 +119,7 @@
                         </p>
                     </div>
                 </div>
-                <div class="card criatura">
+                <div class="card">
                     <h3>Nidhoggr</h3>
                     <p class="descricao">Mitologia Nórdica</p>
                     <img src="img/Nidhoggr.jpg" alt="Representação do dragão Níðhöggr">
@@ -134,7 +134,7 @@
                         </p>
                     </div>
                 </div>
-                <div class="card criatura">
+                <div class="card">
                     <h3>Ammit</h3>
                     <p class="descricao">Mitologia Egípcia</p>
                     <img src="img/Ammit.jpg" alt="Representação da criatura Ammit">
@@ -148,7 +148,7 @@
                         </p>
                     </div>
                 </div>
-                <div class="card criatura">
+                <div class="card">
                     <h3>Apófis</h3>
                     <p class="descricao">Mitologia Egípcia</p>
                     <img src="img/Apofis.jpg" alt="Representação da serpente Apófis">
@@ -162,7 +162,7 @@
                         </p>
                     </div>
                 </div>
-                <div class="card criatura">
+                <div class="card">
                     <h3>Esfinge</h3>
                     <p class="descricao">Mitologia Egípcia</p>
                     <img src="img/Esfinge.jpg" alt="Representação da Esfinge egípcia">
@@ -178,13 +178,52 @@
                 </div>
             </div>
         </section>
+        <section id="sugestoes">
+            <h2>Sugira uma adição</h2>
+            <p>Conhece alguma mitologia ou informação que não está no site? Envie sua sugestão</p>
+            <form id="formulario">
+                <fieldset>
+                    <legend>Sobre você</legend>
+                    <div>
+                        <label for="nome">Seu nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div>
+                        <label for="email">E-mail (opcional):</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Sugestão</legend>
+                    <div>
+                        <label for="mitologia">Mitologia:</label>
+                        <select id="mitologia" name="mitologia" required>
+                            <option value="">Selecione</option>
+                            <option value="grega">Grega</option>
+                            <option value="nordica">Nórdica</option>
+                            <option value="egipcia">Egípcia</option>
+                            <option value="outra">Outra</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="descricao">Informação ou história:</label>
+                        <textarea id="descricao" name="descricao" required></textarea>
+                    </div>
+                </fieldset>
+                <button type="submit" class="botao">Enviar sugestão</button>
+            </form>
+        </section>
     </main>
     <footer>
-        <p id="logo">MYTHOS</p>
-        <p>Um espaço dedicado ao conhecimento das histórias, crenças e tradições mitológicas de diferentes civilizações.</p>
-        <p id="contato">Contato e Informações</p>
-        <p>Contato: contato_mythos@gmail.com</p>
-        <a href="">Enviar uma sugestão</a>
+        <div>
+            <p id="logo">MYTHOS</p>
+            <p>Um espaço dedicado ao conhecimento das histórias, crenças e tradições mitológicas de diferentes civilizações.</p>
+        </div>
+        <div>
+            <p>Contato e Informações</p>
+            <p>Contato: contato_mythos@gmail.com</p>
+            <a href="criaturas.html#sugestoes">Enviar uma sugestão</a>
+        </div>
     </footer>
 <script src="js/script.js"></script>
 </body>
