@@ -219,7 +219,7 @@ section {
     border-radius: 10px;
 }
 
-#deuses .card {
+#deuses .card, #criaturas-nordico .card {
     height: 300px;
     padding: 15px;
     display: flex;
@@ -228,7 +228,7 @@ section {
     gap: 10px;
 }
 
-#deuses .card img {
+#deuses .card img, #criaturas-nordico .card img {
     width: 80%;
     height: 180px;
     object-fit: cover;
@@ -279,4 +279,27 @@ tbody tr:nth-child(even) {
 
 tbody tr:hover {
     background-color: #e9d9b9;
+}
+
+#apresentacao-mundos {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+#apresentacao-mundos img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+#apresentacao-mundos div {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#apresentacao-mundos ul {
+    padding-left: 20px;
 }
