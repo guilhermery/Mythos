@@ -3,27 +3,31 @@ const cards = document.querySelectorAll(".card");
 const formulario = document.querySelector("#formulario");
 
 botoes.forEach(botao => {
+    /* Função que abre e fecha história de uma criatura pelo clique */
     botao.addEventListener("click", function() {
         const card = this.closest(".card");
         const historia = card.querySelector(".historia");
-
         historia.classList.toggle("visivel");
     });
 });
 
 cards.forEach(card => {
+    /* Função que faz a animação do card ao clicar nele */
     card.addEventListener("click", function() {
         card.classList.toggle("animar");
     });
 });
 
 if (formulario) {
+    /* Condicional para saber se no site possui o forms */
     formulario.addEventListener("reset", function(event) {
+        /* Função que evita o navegador limpar os campos se o usuario clicar em cancelar */
         if (!confirm("Deseja limpar o formulário?")) {
             event.preventDefault();
         }
     });
     formulario.addEventListener("submit", function(event) {
+        /* Função que evita limpar os campos quando o forms é enviado e faz todas as validações */
         event.preventDefault();
 
         const nome = document.querySelector("#nome");
