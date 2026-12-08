@@ -186,16 +186,16 @@
                     <div>
                         <label for="nome">Seu nome:</label>
                         <input type="text" id="nome" name="nome" placeholder="Digite seu nome" minlength="3" maxlength="50" required>
-                        <small class="erro" id="erro-nome"></small>
+                        <span class="erro" id="erro-nome"></span>
                     </div>
                     <div>
                         <label for="email">E-mail:</label>
-                        <input type="email" id="email" name="email" placeholder="exemplo@email.com">
-                        <small class="erro" id="erro-email"></small>
+                        <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+                        <span class="erro" id="erro-email"></span>
                     </div>
                     <div>
                         <label for="telefone">Telefone:</label>
-                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" pattern="[0-9() -]{10,15}">
+                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" pattern="[0-9() -]{10,15}" required>
                     </div>
                 </fieldset>
                 <fieldset>
@@ -213,7 +213,7 @@
                     <div>
                         <label for="descricao">Informação ou história:</label>
                         <textarea id="descricao" name="descricao" placeholder="Conte sua sugestão" minlength="10" maxlength="500" required></textarea>
-                        <small class="erro" id="erro-descricao"></small>
+                        <span class="erro" id="erro-descricao"></span>
                     </div>
                     <div>
                         <p>Você gostaria de ver essa sugestão no site?</p>
@@ -223,12 +223,12 @@
                         <label for="publicacao-nao"> 
                             <input type="radio" id="publicacao-nao" name="publicacao" value="nao"> Não
                         </label>
-                        <small class="erro" id="erro-publicacao"></small>
+                        <span class="erro" id="erro-publicacao"></span>
                     </div>
                 </fieldset>
                 <button type="submit" class="botao">Enviar sugestão</button>
                 <button type="reset" class="botao">Limpar formulário</button>
-                <p id="mensagem-sucesso" aria-live="polite"></p>
+                <span id="mensagem-sucesso" aria-live="polite"></span>
             </form>
         </section>
     </main>

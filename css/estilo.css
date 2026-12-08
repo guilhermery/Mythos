@@ -1,10 +1,10 @@
 :root {
     --cor-fundo: #F5F2EB;
     --cor-fundo-secundaria: #E6E0D5;
-    --cor-primaria: #263B50;
+    --cor-primaria: #272757;
     --cor-secundaria: #D5AD63;
     --cor-texto: #30343B;
-    --cor-texto-secundaria: #dfdfdf;
+    --cor-texto-secundaria: #E6E0D5;
 }
 
 * {
